@@ -1,0 +1,7 @@
+neta
+neta.db
+frontend/node_modules/
+frontend/dist/
+backend/static/*
+!backend/static/.gitkeep
+!backend/static/index.html
